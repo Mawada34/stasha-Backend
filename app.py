@@ -12,7 +12,6 @@ from routes.upload import upload_bp
 
 
 load_dotenv()
-print("DEBUG hash loaded:", os.environ.get("ADMIN_PASSWORD_HASH"))
 app = Flask(__name__)
 CORS(app)  # allows your frontend JS to call this API from a different origin
 
